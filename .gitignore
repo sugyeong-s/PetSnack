@@ -1,0 +1,16 @@
+# Compiled class files
+/build/
+/bin/
+src/main/webapp/WEB-INF/classes/
+
+# Eclipse metadata
+/.settings/
+/.classpath
+/.project
+/.metadata/
+tmp/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+*.log
